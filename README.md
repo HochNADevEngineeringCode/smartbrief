@@ -9,7 +9,7 @@ Aplicación web minimalista enfocada en **UX/UI y Estructura de Datos** que tran
 ### 🔗 Enlaces en Vivo
 
 * **Demo Interactivo (GitHub Pages):** [Probar SmartBrief](https://hochnadevengineeringcode.github.io/smartbrief/static/)
-* **Backend API + SQL (Render):** *(Opcional: pega aquí tu enlace `https://...onrender.com` cuando lo actives)*
+* **Backend API + SQL (Render):** *(Opcional: pega aquí tu enlace `https://hochnadevengineeringcode.github.io/smartbrief/static/` cuando lo actives)*
 
 ---
 
